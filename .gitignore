@@ -1,0 +1,25 @@
+# Build and test output
+bin/
+obj/
+dist/
+TestResults/
+.build-state/
+.preview/
+*.zip
+*.log
+
+# Local tools
+.vs/
+.idea/
+*.suo
+*.user
+
+# Local plugin data and credentials
+data/
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.dpapi
+*.local.json

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows10.0.22621.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/Panel/VoiceFlow.cs;../src/Panel/Transcription.cs;../src/Panel/Microphone.cs;../src/Panel/Subtitle.cs" />
+    <Compile Include="../src/Panel/Chat.cs;../src/Panel/ReplyReader.cs;../src/Panel/LocalText.cs;../src/Panel/Game.cs;../src/Bridge.cs;../src/Preferences.cs" />
+    <ProjectReference Include="../src/Panel/Companion.Panel.csproj" />
+  </ItemGroup>
+</Project>
